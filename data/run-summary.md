@@ -1,16 +1,17 @@
-# Car watch — 2026-11-21
+# Car watch — 2026-11-22
 
 Search: within ~250 km of Cairns QLD 4870 (straight-line), plus QLD listings with unknown distance.
 
-## New since last run: 0
+## New since last run: 1
 
-_none_
+- **2024 Subaru Solterra** — $57,500, 2,880 km, QLD (? away) — [drive](https://www.drive.com.au/cars-for-sale/car/969788863/)
 
-## All current matches: 12
+## All current matches: 15
 
-### Kia EV6 — 0
+### Kia EV6 — 2
 
-_none found_
+- 2024 Kia EV6 — $47,990, 5,358 km, QLD (?) — [drive](https://www.drive.com.au/cars-for-sale/car/970450844/)
+- 2023 Kia EV6 — $59,001, 22,153 km, QLD (?) — [drive](https://www.drive.com.au/cars-for-sale/car/970477277/)
 
 ### BYD Sealion 7 — 12
 
@@ -27,9 +28,9 @@ _none found_
 - 2025 BYD SEALION 7 — $56,990, 3,187 km, QLD (?) — [drive](https://www.drive.com.au/cars-for-sale/car/970485755/)
 - 2026 BYD SEALION 7 — $63,990, 542 km, ? (?) — [drive](https://www.drive.com.au/cars-for-sale/car/g-117155/)
 
-### Subaru Solterra — 0
+### Subaru Solterra — 1
 
-_none found_
+- 2024 Subaru Solterra — $57,500, 2,880 km, QLD (?) — [drive](https://www.drive.com.au/cars-for-sale/car/969788863/)
 
 ## Source status
 
@@ -47,6 +48,6 @@ _none found_
 | gumtree | kia-ev6 | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
 | gumtree | byd-sealion-7 | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
 | gumtree | subaru-solterra | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
-| drive | kia-ev6 | ❌ all search/hub URLs blocked or failed (last status 403) | 0 | 0 |
-| drive | byd-sealion-7 | ✅ ok | 60 | 12 |
+| drive | kia-ev6 | ✅ ok | 100 | 30 |
+| drive | byd-sealion-7 | ✅ ok | 74 | 12 |
 | drive | subaru-solterra | ✅ ok | 74 | 10 |
