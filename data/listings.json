@@ -1,5 +1,1716 @@
 {
  "listings": {
+  "carsales:6547346": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 450,
+   "price": 111046,
+   "price_history": [
+    [
+     "2026-11-24",
+     111046
+    ]
+   ],
+   "price_text": "111046",
+   "query_key": "kia-ev6",
+   "source": "carsales",
+   "source_id": "6547346",
+   "state": null,
+   "title": "2026 Kia EV6 GT Auto AWD MY27",
+   "url": "https://www.carsales.com.au/cars/details/2026-kia-ev6-gt-auto-awd-my27/SHRM-AD-6547346/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2026
+  },
+  "carsales:6547347": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 522,
+   "price": 97626,
+   "price_history": [
+    [
+     "2026-11-24",
+     97626
+    ]
+   ],
+   "price_text": "97626",
+   "query_key": "kia-ev6",
+   "source": "carsales",
+   "source_id": "6547347",
+   "state": null,
+   "title": "2026 Kia EV6 GT-Line Auto AWD MY27",
+   "url": "https://www.carsales.com.au/cars/details/2026-kia-ev6-gt-line-auto-awd-my27/SHRM-AD-6547347/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2026
+  },
+  "carsales:6547349": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 560,
+   "price": 89106,
+   "price_history": [
+    [
+     "2026-11-24",
+     89106
+    ]
+   ],
+   "price_text": "89106",
+   "query_key": "kia-ev6",
+   "source": "carsales",
+   "source_id": "6547349",
+   "state": null,
+   "title": "2026 Kia EV6 GT-Line Auto MY27",
+   "url": "https://www.carsales.com.au/cars/details/2026-kia-ev6-gt-line-auto-my27/SHRM-AD-6547349/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2026
+  },
+  "carsales:6547350": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 582,
+   "price": 80853,
+   "price_history": [
+    [
+     "2026-11-24",
+     80853
+    ]
+   ],
+   "price_text": "80853",
+   "query_key": "kia-ev6",
+   "source": "carsales",
+   "source_id": "6547350",
+   "state": null,
+   "title": "2026 Kia EV6 Air Auto MY27",
+   "url": "https://www.carsales.com.au/cars/details/2026-kia-ev6-air-auto-my27/SHRM-AD-6547350/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2026
+  },
+  "carsales:6551215": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 566,
+   "price": 72636,
+   "price_history": [
+    [
+     "2026-11-24",
+     72636
+    ]
+   ],
+   "price_text": "72636",
+   "query_key": "subaru-solterra",
+   "source": "carsales",
+   "source_id": "6551215",
+   "state": null,
+   "title": "2026 Subaru Solterra AWD E1-1 Auto AWD MY27",
+   "url": "https://www.carsales.com.au/cars/details/2026-subaru-solterra-awd-e1-1-auto-awd-my27/SHRM-AD-6551215/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2026
+  },
+  "carsales:6551219": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 566,
+   "price": 72636,
+   "price_history": [
+    [
+     "2026-11-24",
+     72636
+    ]
+   ],
+   "price_text": "72636",
+   "query_key": "subaru-solterra",
+   "source": "carsales",
+   "source_id": "6551219",
+   "state": null,
+   "title": "2026 Subaru Solterra AWD E1-1 Auto AWD MY27",
+   "url": "https://www.carsales.com.au/cars/details/2026-subaru-solterra-awd-e1-1-auto-awd-my27/SHRM-AD-6551219/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2026
+  },
+  "carsales:6551224": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 517,
+   "price": 79026,
+   "price_history": [
+    [
+     "2026-11-24",
+     79026
+    ]
+   ],
+   "price_text": "79026",
+   "query_key": "subaru-solterra",
+   "source": "carsales",
+   "source_id": "6551224",
+   "state": null,
+   "title": "2026 Subaru Solterra AWD Touring E1-1 Auto AWD MY27",
+   "url": "https://www.carsales.com.au/cars/details/2026-subaru-solterra-awd-touring-e1-1-auto-awd-my27/SHRM-AD-6551224/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2026
+  },
+  "carsales:6551230": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 517,
+   "price": 78323,
+   "price_history": [
+    [
+     "2026-11-24",
+     78323
+    ]
+   ],
+   "price_text": "78323",
+   "query_key": "subaru-solterra",
+   "source": "carsales",
+   "source_id": "6551230",
+   "state": null,
+   "title": "2026 Subaru Solterra AWD Touring E1-1 Auto AWD MY27",
+   "url": "https://www.carsales.com.au/cars/details/2026-subaru-solterra-awd-touring-e1-1-auto-awd-my27/SHRM-AD-6551230/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2026
+  },
+  "carsales:6551232": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 517,
+   "price": 79026,
+   "price_history": [
+    [
+     "2026-11-24",
+     79026
+    ]
+   ],
+   "price_text": "79026",
+   "query_key": "subaru-solterra",
+   "source": "carsales",
+   "source_id": "6551232",
+   "state": null,
+   "title": "2026 Subaru Solterra AWD Touring E1-1 Auto AWD MY27",
+   "url": "https://www.carsales.com.au/cars/details/2026-subaru-solterra-awd-touring-e1-1-auto-awd-my27/SHRM-AD-6551232/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2026
+  },
+  "carsales:6551233": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 517,
+   "price": 79026,
+   "price_history": [
+    [
+     "2026-11-24",
+     79026
+    ]
+   ],
+   "price_text": "79026",
+   "query_key": "subaru-solterra",
+   "source": "carsales",
+   "source_id": "6551233",
+   "state": null,
+   "title": "2026 Subaru Solterra AWD Touring E1-1 Auto AWD MY27",
+   "url": "https://www.carsales.com.au/cars/details/2026-subaru-solterra-awd-touring-e1-1-auto-awd-my27/SHRM-AD-6551233/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2026
+  },
+  "carsales:6552981": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 522,
+   "price": 97626,
+   "price_history": [
+    [
+     "2026-11-24",
+     97626
+    ]
+   ],
+   "price_text": "97626",
+   "query_key": "kia-ev6",
+   "source": "carsales",
+   "source_id": "6552981",
+   "state": null,
+   "title": "2026 Kia EV6 GT-Line Auto AWD MY27",
+   "url": "https://www.carsales.com.au/cars/details/2026-kia-ev6-gt-line-auto-awd-my27/SHRM-AD-6552981/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2026
+  },
+  "carsales:6553348": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 566,
+   "price": 72636,
+   "price_history": [
+    [
+     "2026-11-24",
+     72636
+    ]
+   ],
+   "price_text": "72636",
+   "query_key": "subaru-solterra",
+   "source": "carsales",
+   "source_id": "6553348",
+   "state": null,
+   "title": "2026 Subaru Solterra AWD E1-1 Auto AWD MY27",
+   "url": "https://www.carsales.com.au/cars/details/2026-subaru-solterra-awd-e1-1-auto-awd-my27/SHRM-AD-6553348/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2026
+  },
+  "carsales:6553832": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 566,
+   "price": 72636,
+   "price_history": [
+    [
+     "2026-11-24",
+     72636
+    ]
+   ],
+   "price_text": "72636",
+   "query_key": "subaru-solterra",
+   "source": "carsales",
+   "source_id": "6553832",
+   "state": null,
+   "title": "2026 Subaru Solterra AWD E1-1 Auto AWD MY27",
+   "url": "https://www.carsales.com.au/cars/details/2026-subaru-solterra-awd-e1-1-auto-awd-my27/SHRM-AD-6553832/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2026
+  },
+  "carsales:683322": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 482,
+   "price": 60857,
+   "price_history": [
+    [
+     "2026-11-24",
+     60857
+    ]
+   ],
+   "price_text": "60857",
+   "query_key": "byd-sealion-7",
+   "source": "carsales",
+   "source_id": "683322",
+   "state": null,
+   "title": "2026 BYD SEALION 7 Premium Auto MY25",
+   "url": "https://www.carsales.com.au/cars/details/2026-byd-sealion-7-premium-auto-my25/SHRM-AD-683322/",
+   "variant": null,
+   "variant_match": true,
+   "year": 2026
+  },
+  "carsales:683323": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 456,
+   "price": 70442,
+   "price_history": [
+    [
+     "2026-11-24",
+     70442
+    ]
+   ],
+   "price_text": "70442",
+   "query_key": "byd-sealion-7",
+   "source": "carsales",
+   "source_id": "683323",
+   "state": null,
+   "title": "2026 BYD SEALION 7 Performance Auto AWD MY25",
+   "url": "https://www.carsales.com.au/cars/details/2026-byd-sealion-7-performance-auto-awd-my25/SHRM-AD-683323/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2026
+  },
+  "carsales:OAG-AD-22944648": {
+   "active": true,
+   "condition": "demo",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 2880,
+   "price": 57500,
+   "price_history": [
+    [
+     "2026-11-24",
+     57500
+    ]
+   ],
+   "price_text": "57500",
+   "query_key": "subaru-solterra",
+   "source": "carsales",
+   "source_id": "OAG-AD-22944648",
+   "state": null,
+   "title": "2024 Subaru Solterra AWD Touring E1-1 Auto AWD MY24",
+   "url": "https://www.carsales.com.au/cars/details/2024-subaru-solterra-awd-touring-e1-1-auto-awd-my24/OAG-AD-22944648/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2024
+  },
+  "carsales:OAG-AD-25167718": {
+   "active": true,
+   "condition": "demo",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 1245,
+   "price": 51990,
+   "price_history": [
+    [
+     "2026-11-24",
+     51990
+    ]
+   ],
+   "price_text": "51990",
+   "query_key": "kia-ev6",
+   "source": "carsales",
+   "source_id": "OAG-AD-25167718",
+   "state": null,
+   "title": "2024 Kia EV6 Air Auto MY24",
+   "url": "https://www.carsales.com.au/cars/details/2024-kia-ev6-air-auto-my24/OAG-AD-25167718/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2024
+  },
+  "carsales:OAG-AD-25717628": {
+   "active": true,
+   "condition": "demo",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 3299,
+   "price": 59777,
+   "price_history": [
+    [
+     "2026-11-24",
+     59777
+    ]
+   ],
+   "price_text": "59777",
+   "query_key": "subaru-solterra",
+   "source": "carsales",
+   "source_id": "OAG-AD-25717628",
+   "state": null,
+   "title": "2025 Subaru Solterra AWD E1-1 Auto AWD MY26",
+   "url": "https://www.carsales.com.au/cars/details/2025-subaru-solterra-awd-e1-1-auto-awd-my26/OAG-AD-25717628/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2025
+  },
+  "carsales:OAG-AD-25726883": {
+   "active": true,
+   "condition": "demo",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 1700,
+   "price": 61988,
+   "price_history": [
+    [
+     "2026-11-24",
+     61988
+    ]
+   ],
+   "price_text": "61988",
+   "query_key": "subaru-solterra",
+   "source": "carsales",
+   "source_id": "OAG-AD-25726883",
+   "state": null,
+   "title": "2025 Subaru Solterra AWD E1-1 Auto AWD MY26",
+   "url": "https://www.carsales.com.au/cars/details/2025-subaru-solterra-awd-e1-1-auto-awd-my26/OAG-AD-25726883/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2025
+  },
+  "carsales:OAG-AD-25727698": {
+   "active": true,
+   "condition": "demo",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 7,
+   "price": 61988,
+   "price_history": [
+    [
+     "2026-11-24",
+     61988
+    ]
+   ],
+   "price_text": "61988",
+   "query_key": "subaru-solterra",
+   "source": "carsales",
+   "source_id": "OAG-AD-25727698",
+   "state": null,
+   "title": "2025 Subaru Solterra AWD E1-1 Auto AWD MY26",
+   "url": "https://www.carsales.com.au/cars/details/2025-subaru-solterra-awd-e1-1-auto-awd-my26/OAG-AD-25727698/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2025
+  },
+  "carsales:OAG-AD-25733701": {
+   "active": true,
+   "condition": "demo",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 2149,
+   "price": 70999,
+   "price_history": [
+    [
+     "2026-11-24",
+     70999
+    ]
+   ],
+   "price_text": "70999",
+   "query_key": "subaru-solterra",
+   "source": "carsales",
+   "source_id": "OAG-AD-25733701",
+   "state": null,
+   "title": "2026 Subaru Solterra AWD Touring E1-1 Auto AWD MY26",
+   "url": "https://www.carsales.com.au/cars/details/2026-subaru-solterra-awd-touring-e1-1-auto-awd-my26/OAG-AD-25733701/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2026
+  },
+  "carsales:OAG-AD-25736287": {
+   "active": true,
+   "condition": "demo",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 2200,
+   "price": 65888,
+   "price_history": [
+    [
+     "2026-11-24",
+     65888
+    ]
+   ],
+   "price_text": "65888",
+   "query_key": "subaru-solterra",
+   "source": "carsales",
+   "source_id": "OAG-AD-25736287",
+   "state": null,
+   "title": "2025 Subaru Solterra AWD Touring E1-1 Auto AWD MY26",
+   "url": "https://www.carsales.com.au/cars/details/2025-subaru-solterra-awd-touring-e1-1-auto-awd-my26/OAG-AD-25736287/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2025
+  },
+  "carsales:OAG-AD-25752880": {
+   "active": true,
+   "condition": "demo",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 4280,
+   "price": 62990,
+   "price_history": [
+    [
+     "2026-11-24",
+     62990
+    ]
+   ],
+   "price_text": "62990",
+   "query_key": "subaru-solterra",
+   "source": "carsales",
+   "source_id": "OAG-AD-25752880",
+   "state": null,
+   "title": "2025 Subaru Solterra AWD E1-1 Auto AWD MY26",
+   "url": "https://www.carsales.com.au/cars/details/2025-subaru-solterra-awd-e1-1-auto-awd-my26/OAG-AD-25752880/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2025
+  },
+  "carsales:OAG-AD-25760366": {
+   "active": true,
+   "condition": "demo",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 7309,
+   "price": 59777,
+   "price_history": [
+    [
+     "2026-11-24",
+     59777
+    ]
+   ],
+   "price_text": "59777",
+   "query_key": "subaru-solterra",
+   "source": "carsales",
+   "source_id": "OAG-AD-25760366",
+   "state": null,
+   "title": "2025 Subaru Solterra AWD E1-1 Auto AWD MY26",
+   "url": "https://www.carsales.com.au/cars/details/2025-subaru-solterra-awd-e1-1-auto-awd-my26/OAG-AD-25760366/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2025
+  },
+  "carsales:OAG-AD-25820743": {
+   "active": true,
+   "condition": "demo",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 2190,
+   "price": 61888,
+   "price_history": [
+    [
+     "2026-11-24",
+     61888
+    ]
+   ],
+   "price_text": "61888",
+   "query_key": "subaru-solterra",
+   "source": "carsales",
+   "source_id": "OAG-AD-25820743",
+   "state": null,
+   "title": "2025 Subaru Solterra AWD E1-1 Auto AWD MY26",
+   "url": "https://www.carsales.com.au/cars/details/2025-subaru-solterra-awd-e1-1-auto-awd-my26/OAG-AD-25820743/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2025
+  },
+  "carsales:OAG-AD-25879128": {
+   "active": true,
+   "condition": "demo",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 200,
+   "price": 64690,
+   "price_history": [
+    [
+     "2026-11-24",
+     64690
+    ]
+   ],
+   "price_text": "64690",
+   "query_key": "subaru-solterra",
+   "source": "carsales",
+   "source_id": "OAG-AD-25879128",
+   "state": null,
+   "title": "2026 Subaru Solterra AWD Touring E1-1 Auto AWD MY26",
+   "url": "https://www.carsales.com.au/cars/details/2026-subaru-solterra-awd-touring-e1-1-auto-awd-my26/OAG-AD-25879128/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2026
+  },
+  "carsales:OAG-AD-25998547": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 6499,
+   "price": 55990,
+   "price_history": [
+    [
+     "2026-11-24",
+     55990
+    ]
+   ],
+   "price_text": "55990",
+   "query_key": "byd-sealion-7",
+   "source": "carsales",
+   "source_id": "OAG-AD-25998547",
+   "state": null,
+   "title": "2025 BYD SEALION 7 Performance Auto AWD MY25",
+   "url": "https://www.carsales.com.au/cars/details/2025-byd-sealion-7-performance-auto-awd-my25/OAG-AD-25998547/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2025
+  },
+  "carsales:OAG-AD-26032894": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 59934,
+   "price": 43880,
+   "price_history": [
+    [
+     "2026-11-24",
+     43880
+    ]
+   ],
+   "price_text": "43880",
+   "query_key": "kia-ev6",
+   "source": "carsales",
+   "source_id": "OAG-AD-26032894",
+   "state": null,
+   "title": "2024 Kia EV6 GT-Line Auto MY24",
+   "url": "https://www.carsales.com.au/cars/details/2024-kia-ev6-gt-line-auto-my24/OAG-AD-26032894/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2024
+  },
+  "carsales:OAG-AD-26130994": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 2563,
+   "price": 55990,
+   "price_history": [
+    [
+     "2026-11-24",
+     55990
+    ]
+   ],
+   "price_text": "55990",
+   "query_key": "byd-sealion-7",
+   "source": "carsales",
+   "source_id": "OAG-AD-26130994",
+   "state": null,
+   "title": "2025 BYD SEALION 7 Performance Auto AWD MY25",
+   "url": "https://www.carsales.com.au/cars/details/2025-byd-sealion-7-performance-auto-awd-my25/OAG-AD-26130994/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2025
+  },
+  "carsales:OAG-AD-26226292": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 5312,
+   "price": 47986,
+   "price_history": [
+    [
+     "2026-11-24",
+     47986
+    ]
+   ],
+   "price_text": "47986",
+   "query_key": "byd-sealion-7",
+   "source": "carsales",
+   "source_id": "OAG-AD-26226292",
+   "state": null,
+   "title": "2025 BYD SEALION 7 Premium Auto MY25",
+   "url": "https://www.carsales.com.au/cars/details/2025-byd-sealion-7-premium-auto-my25/OAG-AD-26226292/",
+   "variant": null,
+   "variant_match": true,
+   "year": 2025
+  },
+  "carsales:OAG-AD-26269861": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 10,
+   "price": 72500,
+   "price_history": [
+    [
+     "2026-11-24",
+     72500
+    ]
+   ],
+   "price_text": "72500",
+   "query_key": "subaru-solterra",
+   "source": "carsales",
+   "source_id": "OAG-AD-26269861",
+   "state": null,
+   "title": "2026 Subaru Solterra AWD Touring E1-1 Auto AWD MY26",
+   "url": "https://www.carsales.com.au/cars/details/2026-subaru-solterra-awd-touring-e1-1-auto-awd-my26/OAG-AD-26269861/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2026
+  },
+  "carsales:OAG-AD-26331924": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 59306,
+   "price": 40490,
+   "price_history": [
+    [
+     "2026-11-24",
+     40490
+    ]
+   ],
+   "price_text": "40490",
+   "query_key": "kia-ev6",
+   "source": "carsales",
+   "source_id": "OAG-AD-26331924",
+   "state": null,
+   "title": "2024 Kia EV6 Air Auto MY24",
+   "url": "https://www.carsales.com.au/cars/details/2024-kia-ev6-air-auto-my24/OAG-AD-26331924/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2024
+  },
+  "carsales:OAG-AD-26337143": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 72413,
+   "price": 41888,
+   "price_history": [
+    [
+     "2026-11-24",
+     41888
+    ]
+   ],
+   "price_text": "41888",
+   "query_key": "kia-ev6",
+   "source": "carsales",
+   "source_id": "OAG-AD-26337143",
+   "state": null,
+   "title": "2023 Kia EV6 GT-Line Auto MY24",
+   "url": "https://www.carsales.com.au/cars/details/2023-kia-ev6-gt-line-auto-my24/OAG-AD-26337143/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2023
+  },
+  "carsales:OAG-AD-26365245": {
+   "active": true,
+   "condition": "demo",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 829,
+   "price": 69990,
+   "price_history": [
+    [
+     "2026-11-24",
+     69990
+    ]
+   ],
+   "price_text": "69990",
+   "query_key": "subaru-solterra",
+   "source": "carsales",
+   "source_id": "OAG-AD-26365245",
+   "state": null,
+   "title": "2026 Subaru Solterra AWD Touring E1-1 Auto AWD MY26",
+   "url": "https://www.carsales.com.au/cars/details/2026-subaru-solterra-awd-touring-e1-1-auto-awd-my26/OAG-AD-26365245/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2026
+  },
+  "carsales:OAG-AD-26386152": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 3910,
+   "price": 84995,
+   "price_history": [
+    [
+     "2026-11-24",
+     84995
+    ]
+   ],
+   "price_text": "84995",
+   "query_key": "kia-ev6",
+   "source": "carsales",
+   "source_id": "OAG-AD-26386152",
+   "state": null,
+   "title": "2026 Kia EV6 GT-Line Auto AWD MY27",
+   "url": "https://www.carsales.com.au/cars/details/2026-kia-ev6-gt-line-auto-awd-my27/OAG-AD-26386152/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2026
+  },
+  "carsales:OAG-AD-26403604": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 5553,
+   "price": 57986,
+   "price_history": [
+    [
+     "2026-11-24",
+     57986
+    ]
+   ],
+   "price_text": "57986",
+   "query_key": "byd-sealion-7",
+   "source": "carsales",
+   "source_id": "OAG-AD-26403604",
+   "state": null,
+   "title": "2025 BYD SEALION 7 Performance Auto AWD MY25",
+   "url": "https://www.carsales.com.au/cars/details/2025-byd-sealion-7-performance-auto-awd-my25/OAG-AD-26403604/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2025
+  },
+  "carsales:OAG-AD-26419911": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 5358,
+   "price": 47990,
+   "price_history": [
+    [
+     "2026-11-24",
+     47990
+    ]
+   ],
+   "price_text": "47990",
+   "query_key": "kia-ev6",
+   "source": "carsales",
+   "source_id": "OAG-AD-26419911",
+   "state": null,
+   "title": "2024 Kia EV6 Air Auto MY24",
+   "url": "https://www.carsales.com.au/cars/details/2024-kia-ev6-air-auto-my24/OAG-AD-26419911/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2024
+  },
+  "carsales:OAG-AD-26448214": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 23139,
+   "price": 50950,
+   "price_history": [
+    [
+     "2026-11-24",
+     50950
+    ]
+   ],
+   "price_text": "50950",
+   "query_key": "kia-ev6",
+   "source": "carsales",
+   "source_id": "OAG-AD-26448214",
+   "state": null,
+   "title": "2023 Kia EV6 GT-Line Auto AWD MY24",
+   "url": "https://www.carsales.com.au/cars/details/2023-kia-ev6-gt-line-auto-awd-my24/OAG-AD-26448214/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2023
+  },
+  "carsales:OAG-AD-26453406": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 3287,
+   "price": 49990,
+   "price_history": [
+    [
+     "2026-11-24",
+     49990
+    ]
+   ],
+   "price_text": "49990",
+   "query_key": "byd-sealion-7",
+   "source": "carsales",
+   "source_id": "OAG-AD-26453406",
+   "state": null,
+   "title": "2025 BYD SEALION 7 Premium Auto MY25",
+   "url": "https://www.carsales.com.au/cars/details/2025-byd-sealion-7-premium-auto-my25/OAG-AD-26453406/",
+   "variant": null,
+   "variant_match": true,
+   "year": 2025
+  },
+  "carsales:OAG-AD-26455504": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 3187,
+   "price": 56990,
+   "price_history": [
+    [
+     "2026-11-24",
+     56990
+    ]
+   ],
+   "price_text": "56990",
+   "query_key": "byd-sealion-7",
+   "source": "carsales",
+   "source_id": "OAG-AD-26455504",
+   "state": null,
+   "title": "2025 BYD SEALION 7 Performance Auto AWD MY25",
+   "url": "https://www.carsales.com.au/cars/details/2025-byd-sealion-7-performance-auto-awd-my25/OAG-AD-26455504/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2025
+  },
+  "carsales:OAG-AD-26459950": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 3136,
+   "price": 55990,
+   "price_history": [
+    [
+     "2026-11-24",
+     55990
+    ]
+   ],
+   "price_text": "55990",
+   "query_key": "byd-sealion-7",
+   "source": "carsales",
+   "source_id": "OAG-AD-26459950",
+   "state": null,
+   "title": "2025 BYD SEALION 7 Performance Auto AWD MY25",
+   "url": "https://www.carsales.com.au/cars/details/2025-byd-sealion-7-performance-auto-awd-my25/OAG-AD-26459950/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2025
+  },
+  "carsales:OAG-AD-26467100": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 3066,
+   "price": 55990,
+   "price_history": [
+    [
+     "2026-11-24",
+     55990
+    ]
+   ],
+   "price_text": "55990",
+   "query_key": "byd-sealion-7",
+   "source": "carsales",
+   "source_id": "OAG-AD-26467100",
+   "state": null,
+   "title": "2025 BYD SEALION 7 Performance Auto AWD MY25",
+   "url": "https://www.carsales.com.au/cars/details/2025-byd-sealion-7-performance-auto-awd-my25/OAG-AD-26467100/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2025
+  },
+  "carsales:OAG-AD-26477064": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 3128,
+   "price": 49490,
+   "price_history": [
+    [
+     "2026-11-24",
+     49490
+    ]
+   ],
+   "price_text": "49490",
+   "query_key": "byd-sealion-7",
+   "source": "carsales",
+   "source_id": "OAG-AD-26477064",
+   "state": null,
+   "title": "2025 BYD SEALION 7 Premium Auto MY25",
+   "url": "https://www.carsales.com.au/cars/details/2025-byd-sealion-7-premium-auto-my25/OAG-AD-26477064/",
+   "variant": null,
+   "variant_match": true,
+   "year": 2025
+  },
+  "carsales:OAG-AD-26486059": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 22153,
+   "price": 59001,
+   "price_history": [
+    [
+     "2026-11-24",
+     59001
+    ]
+   ],
+   "price_text": "59001",
+   "query_key": "kia-ev6",
+   "source": "carsales",
+   "source_id": "OAG-AD-26486059",
+   "state": null,
+   "title": "2023 Kia EV6 GT Auto AWD MY23",
+   "url": "https://www.carsales.com.au/cars/details/2023-kia-ev6-gt-auto-awd-my23/OAG-AD-26486059/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2023
+  },
+  "carsales:OAG-AD-26488028": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 3160,
+   "price": 53990,
+   "price_history": [
+    [
+     "2026-11-24",
+     53990
+    ]
+   ],
+   "price_text": "53990",
+   "query_key": "byd-sealion-7",
+   "source": "carsales",
+   "source_id": "OAG-AD-26488028",
+   "state": null,
+   "title": "2025 BYD SEALION 7 Performance Auto AWD MY25",
+   "url": "https://www.carsales.com.au/cars/details/2025-byd-sealion-7-performance-auto-awd-my25/OAG-AD-26488028/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2025
+  },
+  "carsales:OAG-AD-26490657": {
+   "active": true,
+   "condition": "demo",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 10,
+   "price": 69872,
+   "price_history": [
+    [
+     "2026-11-24",
+     69872
+    ]
+   ],
+   "price_text": "69872",
+   "query_key": "subaru-solterra",
+   "source": "carsales",
+   "source_id": "OAG-AD-26490657",
+   "state": null,
+   "title": "2026 Subaru Solterra AWD Touring E1-1 Auto AWD MY26",
+   "url": "https://www.carsales.com.au/cars/details/2026-subaru-solterra-awd-touring-e1-1-auto-awd-my26/OAG-AD-26490657/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2026
+  },
+  "carsales:OAG-AD-26523051": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 7116,
+   "price": 49990,
+   "price_history": [
+    [
+     "2026-11-24",
+     49990
+    ]
+   ],
+   "price_text": "49990",
+   "query_key": "byd-sealion-7",
+   "source": "carsales",
+   "source_id": "OAG-AD-26523051",
+   "state": null,
+   "title": "2025 BYD SEALION 7 Premium Auto MY25",
+   "url": "https://www.carsales.com.au/cars/details/2025-byd-sealion-7-premium-auto-my25/OAG-AD-26523051/",
+   "variant": null,
+   "variant_match": true,
+   "year": 2025
+  },
+  "carsales:OAG-AD-26546849": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 18190,
+   "price": 42490,
+   "price_history": [
+    [
+     "2026-11-24",
+     42490
+    ]
+   ],
+   "price_text": "42490",
+   "query_key": "subaru-solterra",
+   "source": "carsales",
+   "source_id": "OAG-AD-26546849",
+   "state": null,
+   "title": "2023 Subaru Solterra AWD Touring E1-1 Auto AWD MY24",
+   "url": "https://www.carsales.com.au/cars/details/2023-subaru-solterra-awd-touring-e1-1-auto-awd-my24/OAG-AD-26546849/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2023
+  },
+  "carsales:SSE-AD-20319177": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 13500,
+   "price": 49900,
+   "price_history": [
+    [
+     "2026-11-24",
+     49900
+    ]
+   ],
+   "price_text": "49900",
+   "query_key": "kia-ev6",
+   "source": "carsales",
+   "source_id": "SSE-AD-20319177",
+   "state": null,
+   "title": "2024 Kia EV6 Air Auto MY24",
+   "url": "https://www.carsales.com.au/cars/details/2024-kia-ev6-air-auto-my24/SSE-AD-20319177/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2024
+  },
+  "carsales:SSE-AD-20397961": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 20300,
+   "price": 57500,
+   "price_history": [
+    [
+     "2026-11-24",
+     57500
+    ]
+   ],
+   "price_text": "57500",
+   "query_key": "kia-ev6",
+   "source": "carsales",
+   "source_id": "SSE-AD-20397961",
+   "state": null,
+   "title": "2023 Kia EV6 GT Auto AWD MY23",
+   "url": "https://www.carsales.com.au/cars/details/2023-kia-ev6-gt-auto-awd-my23/SSE-AD-20397961/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2023
+  },
+  "carsales:SSE-AD-20482483": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 17200,
+   "price": 60000,
+   "price_history": [
+    [
+     "2026-11-24",
+     60000
+    ]
+   ],
+   "price_text": "60000",
+   "query_key": "kia-ev6",
+   "source": "carsales",
+   "source_id": "SSE-AD-20482483",
+   "state": null,
+   "title": "2023 Kia EV6 GT Auto AWD MY24",
+   "url": "https://www.carsales.com.au/cars/details/2023-kia-ev6-gt-auto-awd-my24/SSE-AD-20482483/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2023
+  },
+  "carsales:SSE-AD-20582186": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 15889,
+   "price": 61990,
+   "price_history": [
+    [
+     "2026-11-24",
+     61990
+    ]
+   ],
+   "price_text": "61990",
+   "query_key": "kia-ev6",
+   "source": "carsales",
+   "source_id": "SSE-AD-20582186",
+   "state": null,
+   "title": "2023 Kia EV6 GT Auto AWD MY23",
+   "url": "https://www.carsales.com.au/cars/details/2023-kia-ev6-gt-auto-awd-my23/SSE-AD-20582186/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2023
+  },
+  "carsales:SSE-AD-20675863": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 26376,
+   "price": 39500,
+   "price_history": [
+    [
+     "2026-11-24",
+     39500
+    ]
+   ],
+   "price_text": "39500",
+   "query_key": "kia-ev6",
+   "source": "carsales",
+   "source_id": "SSE-AD-20675863",
+   "state": null,
+   "title": "2023 Kia EV6 Air Auto MY24",
+   "url": "https://www.carsales.com.au/cars/details/2023-kia-ev6-air-auto-my24/SSE-AD-20675863/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2023
+  },
+  "carsales:SSE-AD-20941449": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 36000,
+   "price": 49990,
+   "price_history": [
+    [
+     "2026-11-24",
+     49990
+    ]
+   ],
+   "price_text": "49990",
+   "query_key": "kia-ev6",
+   "source": "carsales",
+   "source_id": "SSE-AD-20941449",
+   "state": null,
+   "title": "2023 Kia EV6 GT-Line Auto AWD MY24",
+   "url": "https://www.carsales.com.au/cars/details/2023-kia-ev6-gt-line-auto-awd-my24/SSE-AD-20941449/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2023
+  },
+  "carsales:SSE-AD-20999171": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 1950,
+   "price": 56000,
+   "price_history": [
+    [
+     "2026-11-24",
+     56000
+    ]
+   ],
+   "price_text": "56000",
+   "query_key": "byd-sealion-7",
+   "source": "carsales",
+   "source_id": "SSE-AD-20999171",
+   "state": null,
+   "title": "2026 BYD SEALION 7 Premium Auto MY25",
+   "url": "https://www.carsales.com.au/cars/details/2026-byd-sealion-7-premium-auto-my25/SSE-AD-20999171/",
+   "variant": null,
+   "variant_match": true,
+   "year": 2026
+  },
+  "carsales:SSE-AD-21017994": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 20590,
+   "price": 55000,
+   "price_history": [
+    [
+     "2026-11-24",
+     55000
+    ]
+   ],
+   "price_text": "55000",
+   "query_key": "kia-ev6",
+   "source": "carsales",
+   "source_id": "SSE-AD-21017994",
+   "state": null,
+   "title": "2023 Kia EV6 GT Auto AWD MY23",
+   "url": "https://www.carsales.com.au/cars/details/2023-kia-ev6-gt-auto-awd-my23/SSE-AD-21017994/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2023
+  },
+  "carsales:SSE-AD-21089093": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 6800,
+   "price": 55800,
+   "price_history": [
+    [
+     "2026-11-24",
+     55800
+    ]
+   ],
+   "price_text": "55800",
+   "query_key": "byd-sealion-7",
+   "source": "carsales",
+   "source_id": "SSE-AD-21089093",
+   "state": null,
+   "title": "2025 BYD SEALION 7 Performance Auto AWD MY25",
+   "url": "https://www.carsales.com.au/cars/details/2025-byd-sealion-7-performance-auto-awd-my25/SSE-AD-21089093/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2025
+  },
+  "carsales:SSE-AD-21141219": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 3974,
+   "price": 53500,
+   "price_history": [
+    [
+     "2026-11-24",
+     53500
+    ]
+   ],
+   "price_text": "53500",
+   "query_key": "byd-sealion-7",
+   "source": "carsales",
+   "source_id": "SSE-AD-21141219",
+   "state": null,
+   "title": "2026 BYD SEALION 7 Premium Auto MY25",
+   "url": "https://www.carsales.com.au/cars/details/2026-byd-sealion-7-premium-auto-my25/SSE-AD-21141219/",
+   "variant": null,
+   "variant_match": true,
+   "year": 2026
+  },
+  "carsales:SSE-AD-21160487": {
+   "active": true,
+   "condition": "new",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-11-24",
+   "location": null,
+   "odometer_km": 9200,
+   "price": 55000,
+   "price_history": [
+    [
+     "2026-11-24",
+     55000
+    ]
+   ],
+   "price_text": "55000",
+   "query_key": "byd-sealion-7",
+   "source": "carsales",
+   "source_id": "SSE-AD-21160487",
+   "state": null,
+   "title": "2026 BYD SEALION 7 Performance Auto AWD MY25",
+   "url": "https://www.carsales.com.au/cars/details/2026-byd-sealion-7-performance-auto-awd-my25/SSE-AD-21160487/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2026
+  },
   "drive:107999": {
    "active": false,
    "condition": null,
@@ -1955,14 +3666,6 @@
  },
  "runs": [
   {
-   "date": "2026-10-25",
-   "new": 0,
-   "sources_ok": [
-    "drive"
-   ],
-   "total_active": 7
-  },
-  {
    "date": "2026-10-26",
    "new": 0,
    "sources_ok": [
@@ -2193,6 +3896,14 @@
     "drive"
    ],
    "total_active": 14
+  },
+  {
+   "date": "2026-11-24",
+   "new": 59,
+   "sources_ok": [
+    "carsales"
+   ],
+   "total_active": 73
   }
  ],
  "version": 1
