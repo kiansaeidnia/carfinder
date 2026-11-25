@@ -1779,7 +1779,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-07-12",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-25",
    "location": null,
    "odometer_km": 567,
    "price": 54990,
@@ -1808,7 +1808,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-07-12",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-25",
    "location": null,
    "odometer_km": 542,
    "price": 63990,
@@ -3021,7 +3021,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-10-16",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-25",
    "location": "QLD",
    "odometer_km": 6499,
    "price": 55990,
@@ -3111,7 +3111,7 @@
    "year": 2026
   },
   "drive:970448262": {
-   "active": true,
+   "active": false,
    "condition": "used",
    "distance_km": null,
    "extra": {
@@ -3135,6 +3135,7 @@
    "state": "QLD",
    "title": "2025 BYD SEALION 7",
    "url": "https://www.drive.com.au/cars-for-sale/car/970448262/",
+   "vanished_on": "2026-11-25",
    "variant": "Performance Wagon 5dr Auto 1sp AWD 390kW [MY25]",
    "variant_match": false,
    "year": 2025
@@ -3147,7 +3148,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-25",
    "location": "QLD",
    "odometer_km": 5358,
    "price": 47990,
@@ -3180,7 +3181,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-10-24",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-25",
    "location": "QLD",
    "odometer_km": 2563,
    "price": 55990,
@@ -3239,7 +3240,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-10-30",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-25",
    "location": "QLD",
    "odometer_km": 3287,
    "price": 49990,
@@ -3358,7 +3359,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-10-31",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-25",
    "location": "QLD",
    "odometer_km": 3136,
    "price": 55990,
@@ -3421,7 +3422,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-25",
    "location": "QLD",
    "odometer_km": 22153,
    "price": 59001,
@@ -3477,7 +3478,7 @@
    "year": 2025
   },
   "drive:970485713": {
-   "active": true,
+   "active": false,
    "condition": "used",
    "distance_km": null,
    "extra": {
@@ -3505,12 +3506,13 @@
    "state": "QLD",
    "title": "2025 BYD SEALION 7",
    "url": "https://www.drive.com.au/cars-for-sale/car/970485713/",
+   "vanished_on": "2026-11-25",
    "variant": "Premium Wagon 5dr Auto 1sp AC230kW [MY25]",
    "variant_match": true,
    "year": 2025
   },
   "drive:970485743": {
-   "active": true,
+   "active": false,
    "condition": "used",
    "distance_km": null,
    "extra": {
@@ -3538,6 +3540,7 @@
    "state": "QLD",
    "title": "2025 BYD SEALION 7",
    "url": "https://www.drive.com.au/cars-for-sale/car/970485743/",
+   "vanished_on": "2026-11-25",
    "variant": "Performance Wagon 5dr Auto 1sp AWD 390kW [MY25]",
    "variant_match": false,
    "year": 2025
@@ -3550,7 +3553,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-11-13",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-25",
    "location": "QLD",
    "odometer_km": 3187,
    "price": 56990,
@@ -3583,7 +3586,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-11-13",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-25",
    "location": "QLD",
    "odometer_km": 3066,
    "price": 55990,
@@ -3642,7 +3645,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-25",
    "location": "QLD",
    "odometer_km": 7116,
    "price": 49990,
@@ -3665,14 +3668,6 @@
   }
  },
  "runs": [
-  {
-   "date": "2026-10-26",
-   "new": 0,
-   "sources_ok": [
-    "drive"
-   ],
-   "total_active": 7
-  },
   {
    "date": "2026-10-27",
    "new": 0,
@@ -3904,6 +3899,14 @@
     "carsales"
    ],
    "total_active": 73
+  },
+  {
+   "date": "2026-11-25",
+   "new": 0,
+   "sources_ok": [
+    "drive"
+   ],
+   "total_active": 70
   }
  ],
  "version": 1
