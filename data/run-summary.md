@@ -1,14 +1,10 @@
-# Car watch — 2026-11-27
+# Car watch — 2026-11-28
 
 Search: within ~250 km of Cairns QLD 4870 (straight-line), plus QLD listings with unknown distance.
 
 ## New since last run: 0
 
 _none_
-
-## Price changes
-
-- 🔻 **2023 Kia EV6** — $59,001 → $58,489 ([drive](https://www.drive.com.au/cars-for-sale/car/970477277/))
 
 ## All current matches: 74
 
@@ -111,6 +107,6 @@ _none_
 | gumtree | kia-ev6 | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
 | gumtree | byd-sealion-7 | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
 | gumtree | subaru-solterra | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
-| drive | kia-ev6 | ✅ ok | 102 | 30 |
-| drive | byd-sealion-7 | ✅ ok | 65 | 10 |
-| drive | subaru-solterra | ✅ ok | 74 | 10 |
+| drive | kia-ev6 | ❌ all search/hub URLs blocked or failed (last status 403) | 0 | 0 |
+| drive | byd-sealion-7 | ❌ all search/hub URLs blocked or failed (last status 403) | 0 | 0 |
+| drive | subaru-solterra | ❌ all search/hub URLs blocked or failed (last status 403) | 0 | 0 |

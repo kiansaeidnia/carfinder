@@ -3677,14 +3677,6 @@
  },
  "runs": [
   {
-   "date": "2026-10-29",
-   "new": 0,
-   "sources_ok": [
-    "drive"
-   ],
-   "total_active": 6
-  },
-  {
    "date": "2026-10-30",
    "new": 3,
    "sources_ok": [
@@ -3914,6 +3906,12 @@
    "sources_ok": [
     "drive"
    ],
+   "total_active": 74
+  },
+  {
+   "date": "2026-11-28",
+   "new": 0,
+   "sources_ok": [],
    "total_active": 74
   }
  ],
