@@ -1,4 +1,4 @@
-# Car watch — 2026-11-29
+# Car watch — 2026-11-30
 
 Search: within ~250 km of Cairns QLD 4870 (straight-line), plus QLD listings with unknown distance.
 
@@ -6,19 +6,14 @@ Search: within ~250 km of Cairns QLD 4870 (straight-line), plus QLD listings wit
 
 _none_
 
-## Price changes
+## All current matches: 68
 
-- 🔻 **2025 BYD SEALION 7** — $55,990 → $54,980 ([drive](https://www.drive.com.au/cars-for-sale/car/970443186/))
-
-## All current matches: 69
-
-### Kia EV6 — 22
+### Kia EV6 — 21
 
 - 2023 Kia EV6 Air Auto MY24 — $39,500, 26,376 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2023-kia-ev6-air-auto-my24/SSE-AD-20675863/)
 - 2024 Kia EV6 Air Auto MY24 — $40,490, 59,306 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2024-kia-ev6-air-auto-my24/OAG-AD-26331924/)
 - 2023 Kia EV6 GT-Line Auto MY24 — $41,888, 72,413 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2023-kia-ev6-gt-line-auto-my24/OAG-AD-26337143/)
 - 2024 Kia EV6 GT-Line Auto MY24 — $43,880, 59,934 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2024-kia-ev6-gt-line-auto-my24/OAG-AD-26032894/)
-- 2024 Kia EV6 — $44,990, 5,358 km, QLD (?) — [drive](https://www.drive.com.au/cars-for-sale/car/970450844/)
 - 2024 Kia EV6 Air Auto MY24 — $47,990, 5,358 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2024-kia-ev6-air-auto-my24/OAG-AD-26419911/)
 - 2024 Kia EV6 Air Auto MY24 — $49,900, 13,500 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2024-kia-ev6-air-auto-my24/SSE-AD-20319177/)
 - 2023 Kia EV6 GT-Line Auto AWD MY24 — $49,990, 36,000 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2023-kia-ev6-gt-line-auto-awd-my24/SSE-AD-20941449/)
@@ -106,6 +101,6 @@ _none_
 | gumtree | kia-ev6 | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
 | gumtree | byd-sealion-7 | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
 | gumtree | subaru-solterra | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
-| drive | kia-ev6 | ✅ ok | 102 | 30 |
-| drive | byd-sealion-7 | ✅ ok | 68 | 9 |
-| drive | subaru-solterra | ✅ ok | 74 | 10 |
+| drive | kia-ev6 | ✅ ok | 50 | 7 |
+| drive | byd-sealion-7 | ✅ ok | 54 | 9 |
+| drive | subaru-solterra | ✅ ok | 56 | 10 |
