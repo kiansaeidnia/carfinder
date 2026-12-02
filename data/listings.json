@@ -1779,7 +1779,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-07-12",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "location": null,
    "odometer_km": 567,
    "price": 54990,
@@ -1808,7 +1808,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-07-12",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "location": null,
    "odometer_km": 542,
    "price": 63990,
@@ -1946,6 +1946,180 @@
    "url": "https://www.drive.com.au/cars-for-sale/car/134801/",
    "vanished_on": "2026-08-22",
    "variant": "CV PE GT. Wagon 5dr Reduction Gear 1sp AWD AC478kW [MY26]",
+   "variant_match": false,
+   "year": 2026
+  },
+  "drive:152217": {
+   "active": true,
+   "condition": null,
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "location": null,
+   "odometer_km": null,
+   "price": 99865,
+   "price_history": [
+    [
+     "2026-12-03",
+     99865
+    ]
+   ],
+   "price_text": "$99,865",
+   "query_key": "kia-ev6",
+   "source": "drive",
+   "source_id": "152217",
+   "state": null,
+   "title": "2026 Kia EV6",
+   "url": "https://www.drive.com.au/cars-for-sale/car/g-152217/",
+   "variant": "CV PE GT. Wagon 5dr Reduction Gear 1sp AWD AC478kW [MY27]",
+   "variant_match": false,
+   "year": 2026
+  },
+  "drive:152218": {
+   "active": true,
+   "condition": null,
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "location": null,
+   "odometer_km": null,
+   "price": 72865,
+   "price_history": [
+    [
+     "2026-12-03",
+     72865
+    ]
+   ],
+   "price_text": "$72,865",
+   "query_key": "kia-ev6",
+   "source": "drive",
+   "source_id": "152218",
+   "state": null,
+   "title": "2026 Kia EV6",
+   "url": "https://www.drive.com.au/cars-for-sale/car/g-152218/",
+   "variant": "CV PE Air. Wagon 5dr Reduction Gear 1sp AC168kW [MY27]",
+   "variant_match": false,
+   "year": 2026
+  },
+  "drive:152219": {
+   "active": true,
+   "condition": null,
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "location": null,
+   "odometer_km": null,
+   "price": 79865,
+   "price_history": [
+    [
+     "2026-12-03",
+     79865
+    ]
+   ],
+   "price_text": "$79,865",
+   "query_key": "kia-ev6",
+   "source": "drive",
+   "source_id": "152219",
+   "state": null,
+   "title": "2026 Kia EV6",
+   "url": "https://www.drive.com.au/cars-for-sale/car/g-152219/",
+   "variant": "CV PE GT-Line. Wagon 5dr Reduction Gear 1sp AC168kW [MY27]",
+   "variant_match": false,
+   "year": 2026
+  },
+  "drive:152220": {
+   "active": true,
+   "condition": null,
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "location": null,
+   "odometer_km": null,
+   "price": 87865,
+   "price_history": [
+    [
+     "2026-12-03",
+     87865
+    ]
+   ],
+   "price_text": "$87,865",
+   "query_key": "kia-ev6",
+   "source": "drive",
+   "source_id": "152220",
+   "state": null,
+   "title": "2026 Kia EV6",
+   "url": "https://www.drive.com.au/cars-for-sale/car/g-152220/",
+   "variant": "CV PE GT-Line. Wagon 5dr Reduction Gear 1sp AWD AC239kW [MY27]",
+   "variant_match": false,
+   "year": 2026
+  },
+  "drive:152428": {
+   "active": true,
+   "condition": null,
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "location": null,
+   "odometer_km": null,
+   "price": 63990,
+   "price_history": [
+    [
+     "2026-12-03",
+     63990
+    ]
+   ],
+   "price_text": "$63,990",
+   "query_key": "subaru-solterra",
+   "source": "drive",
+   "source_id": "152428",
+   "state": null,
+   "title": "2026 Subaru Solterra",
+   "url": "https://www.drive.com.au/cars-for-sale/car/g-152428/",
+   "variant": null,
+   "variant_match": false,
+   "year": 2026
+  },
+  "drive:152429": {
+   "active": true,
+   "condition": null,
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "location": null,
+   "odometer_km": null,
+   "price": 69990,
+   "price_history": [
+    [
+     "2026-12-03",
+     69990
+    ]
+   ],
+   "price_text": "$69,990",
+   "query_key": "subaru-solterra",
+   "source": "drive",
+   "source_id": "152429",
+   "state": null,
+   "title": "2026 Subaru Solterra",
+   "url": "https://www.drive.com.au/cars-for-sale/car/g-152429/",
+   "variant": null,
    "variant_match": false,
    "year": 2026
   },
@@ -3021,7 +3195,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "location": "QLD",
    "odometer_km": 6499,
    "price": 54980,
@@ -3126,7 +3300,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "location": "QLD",
    "odometer_km": 3001,
    "price": 55990,
@@ -3155,7 +3329,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "location": "QLD",
    "odometer_km": 5358,
    "price": 43990,
@@ -3196,7 +3370,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-10-24",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "location": "QLD",
    "odometer_km": 2563,
    "price": 55990,
@@ -3439,7 +3613,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "location": "QLD",
    "odometer_km": 22153,
    "price": 58489,
@@ -3467,6 +3641,35 @@
    "variant": "CV GT. Wagon 5dr Reduction Gear 1sp AWD AC430kW [MY23]",
    "variant_match": false,
    "year": 2023
+  },
+  "drive:970480929": {
+   "active": true,
+   "condition": "demo",
+   "distance_km": null,
+   "extra": {
+    "unknown_distance": true
+   },
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "location": "QLD",
+   "odometer_km": 6246,
+   "price": 69872,
+   "price_history": [
+    [
+     "2026-12-03",
+     69872
+    ]
+   ],
+   "price_text": "$69,872",
+   "query_key": "subaru-solterra",
+   "source": "drive",
+   "source_id": "970480929",
+   "state": "QLD",
+   "title": "2026 Subaru Solterra",
+   "url": "https://www.drive.com.au/cars-for-sale/car/970480929/",
+   "variant": "E1-1 AWD Touring. Wagon 5dr Reduction Gear 1sp 252kW [MY26]",
+   "variant_match": false,
+   "year": 2026
   },
   "drive:970485702": {
    "active": false,
@@ -3574,7 +3777,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "location": "QLD",
    "odometer_km": 3187,
    "price": 55990,
@@ -3611,7 +3814,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "location": "QLD",
    "odometer_km": 3066,
    "price": 55990,
@@ -3670,7 +3873,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "location": "QLD",
    "odometer_km": 7116,
    "price": 49990,
@@ -3693,14 +3896,6 @@
   }
  },
  "runs": [
-  {
-   "date": "2026-11-02",
-   "new": 0,
-   "sources_ok": [
-    "drive"
-   ],
-   "total_active": 8
-  },
   {
    "date": "2026-11-03",
    "new": 0,
@@ -3930,6 +4125,14 @@
     "drive"
    ],
    "total_active": 69
+  },
+  {
+   "date": "2026-12-03",
+   "new": 7,
+   "sources_ok": [
+    "drive"
+   ],
+   "total_active": 76
   }
  ],
  "version": 1
