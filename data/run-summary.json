@@ -1,5 +1,5 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "active": 74,
  "new": 0,
  "price_changes": 0,
@@ -129,19 +129,19 @@
    "source": "drive",
    "query": "kia-ev6",
    "ok": true,
-   "raw": 112,
-   "kept": 34,
-   "engine": "playwright",
+   "raw": 60,
+   "kept": 12,
+   "engine": "requests",
    "error": null,
-   "url": "https://www.drive.com.au/cars-for-sale/search/all/all/kia/ev6/"
+   "url": "https://www.drive.com.au/cars-for-sale/search/qld/all/kia/ev6/"
   },
   {
    "source": "drive",
    "query": "byd-sealion-7",
    "ok": true,
-   "raw": 70,
+   "raw": 52,
    "kept": 8,
-   "engine": "playwright",
+   "engine": "requests",
    "error": null,
    "url": "https://www.drive.com.au/cars-for-sale/search/qld/all/byd/sealion-7/"
   },
@@ -149,9 +149,9 @@
    "source": "drive",
    "query": "subaru-solterra",
    "ok": true,
-   "raw": 78,
+   "raw": 60,
    "kept": 12,
-   "engine": "playwright",
+   "engine": "requests",
    "error": null,
    "url": "https://www.drive.com.au/cars-for-sale/search/qld/all/subaru/solterra/"
   }
