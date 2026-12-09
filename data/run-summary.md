@@ -1,10 +1,10 @@
-# Car watch — 2026-12-08
+# Car watch — 2026-12-09
 
 Search: within ~250 km of Cairns QLD 4870 (straight-line), plus QLD listings with unknown distance.
 
-## New since last run: 1
+## New since last run: 0
 
-- **2025 BYD SEALION 7** ⭐ — $47,990, 3,789 km, QLD (? away) — [drive](https://www.drive.com.au/cars-for-sale/car/970518863/)
+_none_
 
 ## All current matches: 75
 
@@ -110,4 +110,4 @@ Search: within ~250 km of Cairns QLD 4870 (straight-line), plus QLD listings wit
 | gumtree | subaru-solterra | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
 | drive | kia-ev6 | ✅ ok | 112 | 34 |
 | drive | byd-sealion-7 | ✅ ok | 54 | 9 |
-| drive | subaru-solterra | ✅ ok | 60 | 12 |
+| drive | subaru-solterra | ✅ ok | 58 | 11 |
