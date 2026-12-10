@@ -1,10 +1,15 @@
-# Car watch — 2026-12-09
+# Car watch — 2026-12-10
 
 Search: within ~250 km of Cairns QLD 4870 (straight-line), plus QLD listings with unknown distance.
 
 ## New since last run: 0
 
 _none_
+
+## Price changes
+
+- 🔻 **2025 BYD SEALION 7** — $55,990 → $54,990 ([drive](https://www.drive.com.au/cars-for-sale/car/970485770/))
+- 🔻 **2025 BYD SEALION 7** — $54,980 → $53,990 ([drive](https://www.drive.com.au/cars-for-sale/car/970443186/))
 
 ## All current matches: 75
 
@@ -46,8 +51,9 @@ _none_
 - 2025 BYD SEALION 7 ⭐ — $49,990, 7,116 km, QLD (?) — [drive](https://www.drive.com.au/cars-for-sale/car/970492719/)
 - 2026 BYD SEALION 7 Premium Auto MY25 ⭐ — $53,500, 3,974 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2026-byd-sealion-7-premium-auto-my25/SSE-AD-21141219/)
 - 2025 BYD SEALION 7 Performance Auto AWD MY25 — $53,990, 3,160 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2025-byd-sealion-7-performance-auto-awd-my25/OAG-AD-26488028/)
-- 2025 BYD SEALION 7 — $54,980, 6,499 km, QLD (?) — [drive](https://www.drive.com.au/cars-for-sale/car/970443186/)
+- 2025 BYD SEALION 7 — $53,990, 6,499 km, QLD (?) — [drive](https://www.drive.com.au/cars-for-sale/car/970443186/)
 - 2026 BYD SEALION 7 ⭐ — $54,990, 567 km, ? (?) — [drive](https://www.drive.com.au/cars-for-sale/car/g-117154/)
+- 2025 BYD SEALION 7 — $54,990, 3,066 km, QLD (?) — [drive](https://www.drive.com.au/cars-for-sale/car/970485770/)
 - 2026 BYD SEALION 7 Performance Auto AWD MY25 — $55,000, 9,200 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2026-byd-sealion-7-performance-auto-awd-my25/SSE-AD-21160487/)
 - 2025 BYD SEALION 7 Performance Auto AWD MY25 — $55,800, 6,800 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2025-byd-sealion-7-performance-auto-awd-my25/SSE-AD-21089093/)
 - 2025 BYD SEALION 7 Performance Auto AWD MY25 — $55,990, 6,499 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2025-byd-sealion-7-performance-auto-awd-my25/OAG-AD-25998547/)
@@ -57,7 +63,6 @@ _none_
 - 2025 BYD SEALION 7 — $55,990, 3,001 km, QLD (?) — [drive](https://www.drive.com.au/cars-for-sale/car/970448262/)
 - 2025 BYD SEALION 7 — $55,990, 2,563 km, QLD (?) — [drive](https://www.drive.com.au/cars-for-sale/car/970455408/)
 - 2025 BYD SEALION 7 — $55,990, 3,187 km, QLD (?) — [drive](https://www.drive.com.au/cars-for-sale/car/970485755/)
-- 2025 BYD SEALION 7 — $55,990, 3,066 km, QLD (?) — [drive](https://www.drive.com.au/cars-for-sale/car/970485770/)
 - 2026 BYD SEALION 7 Premium Auto MY25 ⭐ — $56,000, 1,950 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2026-byd-sealion-7-premium-auto-my25/SSE-AD-20999171/)
 - 2025 BYD SEALION 7 Performance Auto AWD MY25 — $56,990, 3,187 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2025-byd-sealion-7-performance-auto-awd-my25/OAG-AD-26455504/)
 - 2025 BYD SEALION 7 Performance Auto AWD MY25 — $57,986, 5,553 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2025-byd-sealion-7-performance-auto-awd-my25/OAG-AD-26403604/)
@@ -102,12 +107,12 @@ _none_
 | autotrader | kia-ev6 | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
 | autotrader | byd-sealion-7 | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
 | autotrader | subaru-solterra | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
-| carsguide | kia-ev6 | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
-| carsguide | byd-sealion-7 | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
-| carsguide | subaru-solterra | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
+| carsguide | kia-ev6 | ✅ ok | 2 | 0 |
+| carsguide | byd-sealion-7 | ✅ ok | 2 | 0 |
+| carsguide | subaru-solterra | ✅ ok | 2 | 0 |
 | gumtree | kia-ev6 | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
 | gumtree | byd-sealion-7 | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
 | gumtree | subaru-solterra | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
-| drive | kia-ev6 | ✅ ok | 112 | 34 |
-| drive | byd-sealion-7 | ✅ ok | 54 | 9 |
+| drive | kia-ev6 | ✅ ok | 60 | 12 |
+| drive | byd-sealion-7 | ✅ ok | 58 | 11 |
 | drive | subaru-solterra | ✅ ok | 58 | 11 |
