@@ -1,10 +1,14 @@
-# Car watch — 2026-12-13
+# Car watch — 2026-12-14
 
 Search: within ~250 km of Cairns QLD 4870 (straight-line), plus QLD listings with unknown distance.
 
 ## New since last run: 0
 
 _none_
+
+## Price changes
+
+- 🔺 **2024 Kia EV6** — $41,990 → $52,990 ([drive](https://www.drive.com.au/cars-for-sale/car/970450844/))
 
 ## All current matches: 73
 
@@ -13,13 +17,13 @@ _none_
 - 2023 Kia EV6 Air Auto MY24 — $39,500, 26,376 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2023-kia-ev6-air-auto-my24/SSE-AD-20675863/)
 - 2024 Kia EV6 Air Auto MY24 — $40,490, 59,306 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2024-kia-ev6-air-auto-my24/OAG-AD-26331924/)
 - 2023 Kia EV6 GT-Line Auto MY24 — $41,888, 72,413 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2023-kia-ev6-gt-line-auto-my24/OAG-AD-26337143/)
-- 2024 Kia EV6 — $41,990, 5,358 km, QLD (?) — [drive](https://www.drive.com.au/cars-for-sale/car/970450844/)
 - 2024 Kia EV6 GT-Line Auto MY24 — $43,880, 59,934 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2024-kia-ev6-gt-line-auto-my24/OAG-AD-26032894/)
 - 2024 Kia EV6 Air Auto MY24 — $47,990, 5,358 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2024-kia-ev6-air-auto-my24/OAG-AD-26419911/)
 - 2024 Kia EV6 Air Auto MY24 — $49,900, 13,500 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2024-kia-ev6-air-auto-my24/SSE-AD-20319177/)
 - 2023 Kia EV6 GT-Line Auto AWD MY24 — $49,990, 36,000 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2023-kia-ev6-gt-line-auto-awd-my24/SSE-AD-20941449/)
 - 2023 Kia EV6 GT-Line Auto AWD MY24 — $50,950, 23,139 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2023-kia-ev6-gt-line-auto-awd-my24/OAG-AD-26448214/)
 - 2024 Kia EV6 Air Auto MY24 — $51,990, 1,245 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2024-kia-ev6-air-auto-my24/OAG-AD-25167718/)
+- 2024 Kia EV6 — $52,990, 5,358 km, QLD (?) — [drive](https://www.drive.com.au/cars-for-sale/car/970450844/)
 - 2023 Kia EV6 GT Auto AWD MY23 — $55,000, 20,590 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2023-kia-ev6-gt-auto-awd-my23/SSE-AD-21017994/)
 - 2023 Kia EV6 GT Auto AWD MY23 — $57,500, 20,300 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2023-kia-ev6-gt-auto-awd-my23/SSE-AD-20397961/)
 - 2023 Kia EV6 GT Auto AWD MY23 — $59,001, 22,153 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2023-kia-ev6-gt-auto-awd-my23/OAG-AD-26486059/)
@@ -106,6 +110,6 @@ _none_
 | gumtree | kia-ev6 | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
 | gumtree | byd-sealion-7 | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
 | gumtree | subaru-solterra | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
-| drive | kia-ev6 | ✅ ok | 112 | 34 |
+| drive | kia-ev6 | ✅ ok | 58 | 11 |
 | drive | byd-sealion-7 | ✅ ok | 54 | 9 |
 | drive | subaru-solterra | ✅ ok | 58 | 11 |
