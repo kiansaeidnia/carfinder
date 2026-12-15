@@ -1,14 +1,14 @@
-# Car watch — 2026-12-14
+# Car watch — 2026-12-16
 
 Search: within ~250 km of Cairns QLD 4870 (straight-line), plus QLD listings with unknown distance.
 
-## New since last run: 0
+## New since last run: 1
 
-_none_
+- **2025 BYD SEALION 7** — $54,990, 16,631 km, QLD (? away) — [drive](https://www.drive.com.au/cars-for-sale/car/970531636/)
 
 ## Price changes
 
-- 🔺 **2024 Kia EV6** — $41,990 → $52,990 ([drive](https://www.drive.com.au/cars-for-sale/car/970450844/))
+- 🔻 **2025 BYD SEALION 7** — $49,990 → $49,490 ([drive](https://www.drive.com.au/cars-for-sale/car/970492719/))
 
 ## All current matches: 73
 
@@ -43,16 +43,16 @@ _none_
 ### BYD Sealion 7 — 24
 
 - 2025 BYD SEALION 7 Premium Auto MY25 ⭐ — $47,986, 5,312 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2025-byd-sealion-7-premium-auto-my25/OAG-AD-26226292/)
-- 2025 BYD SEALION 7 ⭐ — $47,990, 3,789 km, QLD (?) — [drive](https://www.drive.com.au/cars-for-sale/car/970518863/)
 - 2025 BYD SEALION 7 Premium Auto MY25 ⭐ — $49,490, 3,128 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2025-byd-sealion-7-premium-auto-my25/OAG-AD-26477064/)
+- 2025 BYD SEALION 7 ⭐ — $49,490, 7,116 km, QLD (?) — [drive](https://www.drive.com.au/cars-for-sale/car/970492719/)
 - 2025 BYD SEALION 7 Premium Auto MY25 ⭐ — $49,990, 3,287 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2025-byd-sealion-7-premium-auto-my25/OAG-AD-26453406/)
 - 2025 BYD SEALION 7 Premium Auto MY25 ⭐ — $49,990, 7,116 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2025-byd-sealion-7-premium-auto-my25/OAG-AD-26523051/)
-- 2025 BYD SEALION 7 ⭐ — $49,990, 7,116 km, QLD (?) — [drive](https://www.drive.com.au/cars-for-sale/car/970492719/)
 - 2026 BYD SEALION 7 Premium Auto MY25 ⭐ — $53,500, 3,974 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2026-byd-sealion-7-premium-auto-my25/SSE-AD-21141219/)
 - 2025 BYD SEALION 7 Performance Auto AWD MY25 — $53,990, 3,160 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2025-byd-sealion-7-performance-auto-awd-my25/OAG-AD-26488028/)
 - 2025 BYD SEALION 7 — $53,990, 6,499 km, QLD (?) — [drive](https://www.drive.com.au/cars-for-sale/car/970443186/)
 - 2026 BYD SEALION 7 ⭐ — $54,990, 567 km, ? (?) — [drive](https://www.drive.com.au/cars-for-sale/car/g-117154/)
 - 2025 BYD SEALION 7 — $54,990, 3,066 km, QLD (?) — [drive](https://www.drive.com.au/cars-for-sale/car/970485770/)
+- 2025 BYD SEALION 7 — $54,990, 16,631 km, QLD (?) — [drive](https://www.drive.com.au/cars-for-sale/car/970531636/)
 - 2026 BYD SEALION 7 Performance Auto AWD MY25 — $55,000, 9,200 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2026-byd-sealion-7-performance-auto-awd-my25/SSE-AD-21160487/)
 - 2025 BYD SEALION 7 Performance Auto AWD MY25 — $55,800, 6,800 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2025-byd-sealion-7-performance-auto-awd-my25/SSE-AD-21089093/)
 - 2025 BYD SEALION 7 Performance Auto AWD MY25 — $55,990, 6,499 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2025-byd-sealion-7-performance-auto-awd-my25/OAG-AD-25998547/)
