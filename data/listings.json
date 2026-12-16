@@ -3366,7 +3366,7 @@
    "last_seen": "2026-12-16",
    "location": "QLD",
    "odometer_km": 5358,
-   "price": 52990,
+   "price": 38990,
    "price_history": [
     [
      "2026-10-21",
@@ -3391,9 +3391,13 @@
     [
      "2026-12-14",
      52990
+    ],
+    [
+     "2026-12-16",
+     38990
     ]
    ],
-   "price_text": "$52,990",
+   "price_text": "$38,990",
    "query_key": "kia-ev6",
    "source": "drive",
    "source_id": "970450844",
@@ -4010,14 +4014,6 @@
  },
  "runs": [
   {
-   "date": "2026-11-15",
-   "new": 0,
-   "sources_ok": [
-    "drive"
-   ],
-   "total_active": 14
-  },
-  {
    "date": "2026-11-16",
    "new": 0,
    "sources_ok": [
@@ -4247,6 +4243,15 @@
   {
    "date": "2026-12-16",
    "new": 1,
+   "sources_ok": [
+    "carsguide",
+    "drive"
+   ],
+   "total_active": 73
+  },
+  {
+   "date": "2026-12-16",
+   "new": 0,
    "sources_ok": [
     "carsguide",
     "drive"
