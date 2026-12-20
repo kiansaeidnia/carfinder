@@ -1,4 +1,4 @@
-# Car watch — 2026-12-20
+# Car watch — 2026-12-21
 
 Search: within ~250 km of Cairns QLD 4870 (straight-line), plus QLD listings with unknown distance.
 
@@ -106,6 +106,6 @@ _none_
 | gumtree | kia-ev6 | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
 | gumtree | byd-sealion-7 | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
 | gumtree | subaru-solterra | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
-| drive | kia-ev6 | ✅ ok | 110 | 34 |
+| drive | kia-ev6 | ✅ ok | 58 | 11 |
 | drive | byd-sealion-7 | ✅ ok | 56 | 10 |
 | drive | subaru-solterra | ✅ ok | 58 | 11 |
