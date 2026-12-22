@@ -1,4 +1,4 @@
-# Car watch — 2026-12-21
+# Car watch — 2026-12-22
 
 Search: within ~250 km of Cairns QLD 4870 (straight-line), plus QLD listings with unknown distance.
 
@@ -6,14 +6,20 @@ Search: within ~250 km of Cairns QLD 4870 (straight-line), plus QLD listings wit
 
 _none_
 
-## All current matches: 73
+## Price changes
 
-### Kia EV6 — 25
+- 🔻 **2025 Subaru Solterra** — $59,777 → $57,777 ([drive](https://www.drive.com.au/cars-for-sale/car/970258740/))
+- 🔻 **2026 Subaru Solterra** — $69,872 → $68,888 ([drive](https://www.drive.com.au/cars-for-sale/car/970480929/))
+
+## All current matches: 78
+
+### Kia EV6 — 27
 
 - 2024 Kia EV6 — $38,990, 5,358 km, QLD (?) — [drive](https://www.drive.com.au/cars-for-sale/car/970450844/)
 - 2023 Kia EV6 Air Auto MY24 — $39,500, 26,376 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2023-kia-ev6-air-auto-my24/SSE-AD-20675863/)
 - 2024 Kia EV6 Air Auto MY24 — $40,490, 59,306 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2024-kia-ev6-air-auto-my24/OAG-AD-26331924/)
 - 2023 Kia EV6 GT-Line Auto MY24 — $41,888, 72,413 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2023-kia-ev6-gt-line-auto-my24/OAG-AD-26337143/)
+- 2023 Kia EV6 — $41,888, 72,413 km, QLD (?) — [drive](https://www.drive.com.au/cars-for-sale/car/970415185/)
 - 2024 Kia EV6 GT-Line Auto MY24 — $43,880, 59,934 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2024-kia-ev6-gt-line-auto-my24/OAG-AD-26032894/)
 - 2024 Kia EV6 Air Auto MY24 — $47,990, 5,358 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2024-kia-ev6-air-auto-my24/OAG-AD-26419911/)
 - 2024 Kia EV6 Air Auto MY24 — $49,900, 13,500 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2024-kia-ev6-air-auto-my24/SSE-AD-20319177/)
@@ -28,6 +34,7 @@ _none_
 - 2026 Kia EV6 — $72,865, —, ? (?) — [drive](https://www.drive.com.au/cars-for-sale/car/g-152218/)
 - 2026 Kia EV6 — $79,865, —, ? (?) — [drive](https://www.drive.com.au/cars-for-sale/car/g-152219/)
 - 2026 Kia EV6 Air Auto MY27 — $80,853, 582 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2026-kia-ev6-air-auto-my27/SHRM-AD-6547350/)
+- 2026 Kia EV6 — $82,600, 9 km, QLD (?) — [drive](https://www.drive.com.au/cars-for-sale/car/970347040/)
 - 2026 Kia EV6 GT-Line Auto AWD MY27 — $84,995, 3,910 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2026-kia-ev6-gt-line-auto-awd-my27/OAG-AD-26386152/)
 - 2026 Kia EV6 — $87,865, —, ? (?) — [drive](https://www.drive.com.au/cars-for-sale/car/g-152220/)
 - 2026 Kia EV6 GT-Line Auto MY27 — $89,106, 560 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2026-kia-ev6-gt-line-auto-my27/SHRM-AD-6547349/)
@@ -36,9 +43,10 @@ _none_
 - 2026 Kia EV6 — $99,865, —, ? (?) — [drive](https://www.drive.com.au/cars-for-sale/car/g-152217/)
 - 2026 Kia EV6 GT Auto AWD MY27 — $111,046, 450 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2026-kia-ev6-gt-auto-awd-my27/SHRM-AD-6547346/)
 
-### BYD Sealion 7 — 24
+### BYD Sealion 7 — 25
 
 - 2025 BYD SEALION 7 Premium Auto MY25 ⭐ — $47,986, 5,312 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2025-byd-sealion-7-premium-auto-my25/OAG-AD-26226292/)
+- 2025 BYD SEALION 7 ⭐ — $47,990, 3,789 km, QLD (?) — [drive](https://www.drive.com.au/cars-for-sale/car/970518863/)
 - 2025 BYD SEALION 7 Premium Auto MY25 ⭐ — $49,490, 3,128 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2025-byd-sealion-7-premium-auto-my25/OAG-AD-26477064/)
 - 2025 BYD SEALION 7 ⭐ — $49,490, 7,116 km, QLD (?) — [drive](https://www.drive.com.au/cars-for-sale/car/970492719/)
 - 2025 BYD SEALION 7 Premium Auto MY25 ⭐ — $49,990, 3,287 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2025-byd-sealion-7-premium-auto-my25/OAG-AD-26453406/)
@@ -63,10 +71,11 @@ _none_
 - 2026 BYD SEALION 7 — $63,990, 542 km, ? (?) — [drive](https://www.drive.com.au/cars-for-sale/car/g-117155/)
 - 2026 BYD SEALION 7 Performance Auto AWD MY25 — $70,442, 456 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2026-byd-sealion-7-performance-auto-awd-my25/SHRM-AD-683323/)
 
-### Subaru Solterra — 24
+### Subaru Solterra — 26
 
 - 2023 Subaru Solterra AWD Touring E1-1 Auto AWD MY24 — $42,490, 18,190 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2023-subaru-solterra-awd-touring-e1-1-auto-awd-my24/OAG-AD-26546849/)
 - 2024 Subaru Solterra AWD Touring E1-1 Auto AWD MY24 — $57,500, 2,880 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2024-subaru-solterra-awd-touring-e1-1-auto-awd-my24/OAG-AD-22944648/)
+- 2025 Subaru Solterra — $57,777, 7,309 km, QLD (?) — [drive](https://www.drive.com.au/cars-for-sale/car/970258740/)
 - 2025 Subaru Solterra AWD E1-1 Auto AWD MY26 — $59,777, 3,299 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2025-subaru-solterra-awd-e1-1-auto-awd-my26/OAG-AD-25717628/)
 - 2025 Subaru Solterra AWD E1-1 Auto AWD MY26 — $59,777, 7,309 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2025-subaru-solterra-awd-e1-1-auto-awd-my26/OAG-AD-25760366/)
 - 2025 Subaru Solterra AWD E1-1 Auto AWD MY26 — $61,888, 2,190 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2025-subaru-solterra-awd-e1-1-auto-awd-my26/OAG-AD-25820743/)
@@ -76,6 +85,7 @@ _none_
 - 2026 Subaru Solterra — $63,990, —, ? (?) — [drive](https://www.drive.com.au/cars-for-sale/car/g-152428/)
 - 2026 Subaru Solterra AWD Touring E1-1 Auto AWD MY26 — $64,690, 200 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2026-subaru-solterra-awd-touring-e1-1-auto-awd-my26/OAG-AD-25879128/)
 - 2025 Subaru Solterra AWD Touring E1-1 Auto AWD MY26 — $65,888, 2,200 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2025-subaru-solterra-awd-touring-e1-1-auto-awd-my26/OAG-AD-25736287/)
+- 2026 Subaru Solterra — $68,888, 6,246 km, QLD (?) — [drive](https://www.drive.com.au/cars-for-sale/car/970480929/)
 - 2026 Subaru Solterra AWD Touring E1-1 Auto AWD MY26 — $69,872, 10 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2026-subaru-solterra-awd-touring-e1-1-auto-awd-my26/OAG-AD-26490657/)
 - 2026 Subaru Solterra AWD Touring E1-1 Auto AWD MY26 — $69,990, 829 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2026-subaru-solterra-awd-touring-e1-1-auto-awd-my26/OAG-AD-26365245/)
 - 2026 Subaru Solterra — $69,990, —, ? (?) — [drive](https://www.drive.com.au/cars-for-sale/car/g-152429/)
@@ -102,10 +112,10 @@ _none_
 | autotrader | subaru-solterra | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
 | carsguide | kia-ev6 | ✅ ok | 2 | 0 |
 | carsguide | byd-sealion-7 | ✅ ok | 2 | 0 |
-| carsguide | subaru-solterra | ✅ ok | 2 | 0 |
+| carsguide | subaru-solterra | ❌ all candidate URLs blocked or failed (last status 429) | 0 | 0 |
 | gumtree | kia-ev6 | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
 | gumtree | byd-sealion-7 | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
 | gumtree | subaru-solterra | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
-| drive | kia-ev6 | ✅ ok | 58 | 11 |
-| drive | byd-sealion-7 | ✅ ok | 56 | 10 |
+| drive | kia-ev6 | ✅ ok | 110 | 34 |
+| drive | byd-sealion-7 | ✅ ok | 58 | 11 |
 | drive | subaru-solterra | ✅ ok | 58 | 11 |
