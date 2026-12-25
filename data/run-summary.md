@@ -1,13 +1,10 @@
-# Car watch — 2026-12-24
+# Car watch — 2026-12-25
 
 Search: within ~250 km of Cairns QLD 4870 (straight-line), plus QLD listings with unknown distance.
 
-## New since last run: 4
+## New since last run: 0
 
-- **2027 BYD SEALION 7** ⭐ — $54,990, —, ? (? away) — [drive](https://www.drive.com.au/cars-for-sale/car/g-165001/)
-- **2027 BYD SEALION 7** — $63,990, —, ? (? away) — [drive](https://www.drive.com.au/cars-for-sale/car/g-165002/)
-- **2027 Subaru Solterra** — $63,990, —, ? (? away) — [drive](https://www.drive.com.au/cars-for-sale/car/g-165322/)
-- **2027 Subaru Solterra** — $69,990, —, ? (? away) — [drive](https://www.drive.com.au/cars-for-sale/car/g-165323/)
+_none_
 
 ## All current matches: 75
 
@@ -50,9 +47,9 @@ Search: within ~250 km of Cairns QLD 4870 (straight-line), plus QLD listings wit
 - 2026 BYD SEALION 7 Premium Auto MY25 ⭐ — $53,500, 3,974 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2026-byd-sealion-7-premium-auto-my25/SSE-AD-21141219/)
 - 2025 BYD SEALION 7 Performance Auto AWD MY25 — $53,990, 3,160 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2025-byd-sealion-7-performance-auto-awd-my25/OAG-AD-26488028/)
 - 2025 BYD SEALION 7 — $53,990, 6,499 km, QLD (?) — [drive](https://www.drive.com.au/cars-for-sale/car/970443186/)
+- 2027 BYD SEALION 7 ⭐ — $54,990, —, ? (?) — [drive](https://www.drive.com.au/cars-for-sale/car/g-165001/)
 - 2025 BYD SEALION 7 — $54,990, 3,066 km, QLD (?) — [drive](https://www.drive.com.au/cars-for-sale/car/970485770/)
 - 2025 BYD SEALION 7 — $54,990, 16,631 km, QLD (?) — [drive](https://www.drive.com.au/cars-for-sale/car/970531636/)
-- 2027 BYD SEALION 7 ⭐ — $54,990, —, ? (?) — [drive](https://www.drive.com.au/cars-for-sale/car/g-165001/)
 - 2026 BYD SEALION 7 Performance Auto AWD MY25 — $55,000, 9,200 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2026-byd-sealion-7-performance-auto-awd-my25/SSE-AD-21160487/)
 - 2025 BYD SEALION 7 Performance Auto AWD MY25 — $55,800, 6,800 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2025-byd-sealion-7-performance-auto-awd-my25/SSE-AD-21089093/)
 - 2025 BYD SEALION 7 Performance Auto AWD MY25 — $55,990, 6,499 km, ? (?) — [carsales](https://www.carsales.com.au/cars/details/2025-byd-sealion-7-performance-auto-awd-my25/OAG-AD-25998547/)
@@ -111,6 +108,6 @@ Search: within ~250 km of Cairns QLD 4870 (straight-line), plus QLD listings wit
 | gumtree | kia-ev6 | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
 | gumtree | byd-sealion-7 | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
 | gumtree | subaru-solterra | ❌ all candidate URLs blocked or failed (last status 403) | 0 | 0 |
-| drive | kia-ev6 | ✅ ok | 60 | 12 |
+| drive | kia-ev6 | ✅ ok | 110 | 34 |
 | drive | byd-sealion-7 | ✅ ok | 60 | 12 |
 | drive | subaru-solterra | ✅ ok | 58 | 11 |
