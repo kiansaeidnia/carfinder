@@ -1,9 +1,9 @@
 {
- "date": "2026-12-26",
- "active": 75,
- "new": 1,
+ "date": "2026-12-27",
+ "active": 74,
+ "new": 0,
  "price_changes": 0,
- "vanished": 2,
+ "vanished": 3,
  "sources": [
   {
    "source": "carsales",
@@ -88,12 +88,12 @@
   {
    "source": "carsguide",
    "query": "subaru-solterra",
-   "ok": true,
-   "raw": 2,
+   "ok": false,
+   "raw": 0,
    "kept": 0,
-   "engine": "playwright",
-   "error": null,
-   "url": "https://www.carsguide.com.au/buy-a-car"
+   "engine": "requests",
+   "error": "all candidate URLs blocked or failed (last status 429)",
+   "url": null
   },
   {
    "source": "gumtree",
@@ -129,31 +129,31 @@
    "source": "drive",
    "query": "kia-ev6",
    "ok": true,
-   "raw": 110,
-   "kept": 34,
-   "engine": "playwright",
+   "raw": 60,
+   "kept": 12,
+   "engine": "requests",
    "error": null,
-   "url": "https://www.drive.com.au/cars-for-sale/search/all/all/kia/ev6/"
+   "url": "https://www.drive.com.au/cars-for-sale/search/qld/all/kia/ev6/"
   },
   {
    "source": "drive",
    "query": "byd-sealion-7",
    "ok": true,
-   "raw": 60,
-   "kept": 12,
-   "engine": "playwright",
+   "raw": 58,
+   "kept": 11,
+   "engine": "requests",
    "error": null,
    "url": "https://www.drive.com.au/cars-for-sale/search/qld/all/byd/sealion-7/"
   },
   {
    "source": "drive",
    "query": "subaru-solterra",
-   "ok": false,
-   "raw": 0,
-   "kept": 0,
+   "ok": true,
+   "raw": 58,
+   "kept": 11,
    "engine": "requests",
-   "error": "all search/hub URLs blocked or failed (last status 403)",
-   "url": null
+   "error": null,
+   "url": "https://www.drive.com.au/cars-for-sale/search/qld/all/subaru/solterra/"
   }
  ]
 }
