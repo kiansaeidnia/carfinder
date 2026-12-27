@@ -1952,7 +1952,7 @@
    "year": 2026
   },
   "drive:152217": {
-   "active": true,
+   "active": false,
    "condition": null,
    "distance_km": null,
    "extra": {
@@ -1976,12 +1976,13 @@
    "state": null,
    "title": "2026 Kia EV6",
    "url": "https://www.drive.com.au/cars-for-sale/car/g-152217/",
+   "vanished_on": "2026-12-28",
    "variant": "CV PE GT. Wagon 5dr Reduction Gear 1sp AWD AC478kW [MY27]",
    "variant_match": false,
    "year": 2026
   },
   "drive:152218": {
-   "active": true,
+   "active": false,
    "condition": null,
    "distance_km": null,
    "extra": {
@@ -2005,12 +2006,13 @@
    "state": null,
    "title": "2026 Kia EV6",
    "url": "https://www.drive.com.au/cars-for-sale/car/g-152218/",
+   "vanished_on": "2026-12-28",
    "variant": "CV PE Air. Wagon 5dr Reduction Gear 1sp AC168kW [MY27]",
    "variant_match": false,
    "year": 2026
   },
   "drive:152219": {
-   "active": true,
+   "active": false,
    "condition": null,
    "distance_km": null,
    "extra": {
@@ -2034,12 +2036,13 @@
    "state": null,
    "title": "2026 Kia EV6",
    "url": "https://www.drive.com.au/cars-for-sale/car/g-152219/",
+   "vanished_on": "2026-12-28",
    "variant": "CV PE GT-Line. Wagon 5dr Reduction Gear 1sp AC168kW [MY27]",
    "variant_match": false,
    "year": 2026
   },
   "drive:152220": {
-   "active": true,
+   "active": false,
    "condition": null,
    "distance_km": null,
    "extra": {
@@ -2063,6 +2066,7 @@
    "state": null,
    "title": "2026 Kia EV6",
    "url": "https://www.drive.com.au/cars-for-sale/car/g-152220/",
+   "vanished_on": "2026-12-28",
    "variant": "CV PE GT-Line. Wagon 5dr Reduction Gear 1sp AWD AC239kW [MY27]",
    "variant_match": false,
    "year": 2026
@@ -2135,7 +2139,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": null,
    "odometer_km": null,
    "price": 54990,
@@ -2164,7 +2168,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": null,
    "odometer_km": null,
    "price": 63990,
@@ -2193,7 +2197,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": null,
    "odometer_km": null,
    "price": 63990,
@@ -2222,7 +2226,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": null,
    "odometer_km": null,
    "price": 69990,
@@ -3319,7 +3323,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": "QLD",
    "odometer_km": 6499,
    "price": 53990,
@@ -3458,7 +3462,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": "QLD",
    "odometer_km": 3001,
    "price": 55990,
@@ -3480,7 +3484,7 @@
    "year": 2025
   },
   "drive:970450844": {
-   "active": true,
+   "active": false,
    "condition": "used",
    "distance_km": null,
    "extra": {
@@ -3528,6 +3532,7 @@
    "state": "QLD",
    "title": "2024 Kia EV6",
    "url": "https://www.drive.com.au/cars-for-sale/car/970450844/",
+   "vanished_on": "2026-12-28",
    "variant": "CV Air. Wagon 5dr Reduction Gear 1sp AC168kW [MY24]",
    "variant_match": false,
    "year": 2024
@@ -3992,7 +3997,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": "QLD",
    "odometer_km": 3066,
    "price": 54990,
@@ -4055,7 +4060,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": "QLD",
    "odometer_km": 7116,
    "price": 49490,
@@ -4118,7 +4123,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": "QLD",
    "odometer_km": 16631,
    "price": 54990,
@@ -4177,7 +4182,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": "QLD",
    "odometer_km": 1025,
    "price": 55990,
@@ -4200,14 +4205,6 @@
   }
  },
  "runs": [
-  {
-   "date": "2026-11-27",
-   "new": 0,
-   "sources_ok": [
-    "drive"
-   ],
-   "total_active": 74
-  },
   {
    "date": "2026-11-28",
    "new": 0,
@@ -4455,6 +4452,15 @@
     "drive"
    ],
    "total_active": 74
+  },
+  {
+   "date": "2026-12-28",
+   "new": 0,
+   "sources_ok": [
+    "carsguide",
+    "drive"
+   ],
+   "total_active": 69
   }
  ],
  "version": 1
