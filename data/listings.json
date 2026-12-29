@@ -2132,7 +2132,7 @@
    "year": 2026
   },
   "drive:165001": {
-   "active": true,
+   "active": false,
    "condition": null,
    "distance_km": null,
    "extra": {
@@ -2156,12 +2156,13 @@
    "state": null,
    "title": "2027 BYD SEALION 7",
    "url": "https://www.drive.com.au/cars-for-sale/car/g-165001/",
+   "vanished_on": "2026-12-29",
    "variant": "Premium Wagon 5dr Auto 1sp AC230kW [MY25]",
    "variant_match": true,
    "year": 2027
   },
   "drive:165002": {
-   "active": true,
+   "active": false,
    "condition": null,
    "distance_km": null,
    "extra": {
@@ -2185,6 +2186,7 @@
    "state": null,
    "title": "2027 BYD SEALION 7",
    "url": "https://www.drive.com.au/cars-for-sale/car/g-165002/",
+   "vanished_on": "2026-12-29",
    "variant": "Performance Wagon 5dr Auto 1sp AWD 390kW [MY25]",
    "variant_match": false,
    "year": 2027
@@ -2197,7 +2199,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "location": null,
    "odometer_km": null,
    "price": 63990,
@@ -2226,7 +2228,7 @@
     "unknown_distance": true
    },
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "location": null,
    "odometer_km": null,
    "price": 69990,
@@ -2348,31 +2350,34 @@
    "year": 2024
   },
   "drive:970153842": {
-   "active": false,
+   "active": true,
    "condition": "demo",
    "distance_km": null,
    "extra": {
     "unknown_distance": true
    },
    "first_seen": "2026-09-26",
-   "last_seen": "2026-09-26",
+   "last_seen": "2026-12-29",
    "location": "QLD",
-   "odometer_km": 1207,
-   "price": 62888,
+   "odometer_km": 1700,
+   "price": 61988,
    "price_history": [
     [
      "2026-09-26",
      62888
+    ],
+    [
+     "2026-12-29",
+     61988
     ]
    ],
-   "price_text": "$62,888",
+   "price_text": "$61,988",
    "query_key": "subaru-solterra",
    "source": "drive",
    "source_id": "970153842",
    "state": "QLD",
    "title": "2025 Subaru Solterra",
    "url": "https://www.drive.com.au/cars-for-sale/car/970153842/",
-   "vanished_on": "2026-09-27",
    "variant": "E1-1 AWD. Wagon 5dr Reduction Gear 1sp 252kW [MY26]",
    "variant_match": false,
    "year": 2025
@@ -2726,31 +2731,34 @@
    "year": 2025
   },
   "drive:970353367": {
-   "active": false,
+   "active": true,
    "condition": "demo",
    "distance_km": null,
    "extra": {
     "unknown_distance": true
    },
    "first_seen": "2026-09-21",
-   "last_seen": "2026-09-21",
+   "last_seen": "2026-12-29",
    "location": "QLD",
-   "odometer_km": 13,
-   "price": 63490,
+   "odometer_km": 3299,
+   "price": 58777,
    "price_history": [
     [
      "2026-09-21",
      63490
+    ],
+    [
+     "2026-12-29",
+     58777
     ]
    ],
-   "price_text": "$63,490",
+   "price_text": "$58,777",
    "query_key": "subaru-solterra",
    "source": "drive",
    "source_id": "970353367",
    "state": "QLD",
    "title": "2025 Subaru Solterra",
    "url": "https://www.drive.com.au/cars-for-sale/car/970353367/",
-   "vanished_on": "2026-09-22",
    "variant": "E1-1 AWD. Wagon 5dr Reduction Gear 1sp 252kW [MY26]",
    "variant_match": false,
    "year": 2025
@@ -3316,7 +3324,7 @@
    "year": 2023
   },
   "drive:970443186": {
-   "active": true,
+   "active": false,
    "condition": "used",
    "distance_km": null,
    "extra": {
@@ -3356,22 +3364,23 @@
    "state": "QLD",
    "title": "2025 BYD SEALION 7",
    "url": "https://www.drive.com.au/cars-for-sale/car/970443186/",
+   "vanished_on": "2026-12-29",
    "variant": "Performance Wagon 5dr Auto 1sp AWD 390kW [MY25]",
    "variant_match": false,
    "year": 2025
   },
   "drive:970447892": {
-   "active": false,
+   "active": true,
    "condition": "demo",
    "distance_km": null,
    "extra": {
     "unknown_distance": true
    },
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-29",
    "location": "QLD",
    "odometer_km": 2190,
-   "price": 61888,
+   "price": 58990,
    "price_history": [
     [
      "2026-10-28",
@@ -3380,16 +3389,19 @@
     [
      "2026-11-26",
      61888
+    ],
+    [
+     "2026-12-29",
+     58990
     ]
    ],
-   "price_text": "$61,888",
+   "price_text": "$58,990",
    "query_key": "subaru-solterra",
    "source": "drive",
    "source_id": "970447892",
    "state": "QLD",
    "title": "2025 Subaru Solterra",
    "url": "https://www.drive.com.au/cars-for-sale/car/970447892/",
-   "vanished_on": "2026-11-27",
    "variant": "E1-1 AWD. Wagon 5dr Reduction Gear 1sp 252kW [MY26]",
    "variant_match": false,
    "year": 2025
@@ -3455,7 +3467,7 @@
    "year": 2026
   },
   "drive:970448262": {
-   "active": true,
+   "active": false,
    "condition": "used",
    "distance_km": null,
    "extra": {
@@ -3479,6 +3491,7 @@
    "state": "QLD",
    "title": "2025 BYD SEALION 7",
    "url": "https://www.drive.com.au/cars-for-sale/car/970448262/",
+   "vanished_on": "2026-12-29",
    "variant": "Performance Wagon 5dr Auto 1sp AWD 390kW [MY25]",
    "variant_match": false,
    "year": 2025
@@ -3990,7 +4003,7 @@
    "year": 2025
   },
   "drive:970485770": {
-   "active": true,
+   "active": false,
    "condition": "used",
    "distance_km": null,
    "extra": {
@@ -4018,6 +4031,7 @@
    "state": "QLD",
    "title": "2025 BYD SEALION 7",
    "url": "https://www.drive.com.au/cars-for-sale/car/970485770/",
+   "vanished_on": "2026-12-29",
    "variant": "Performance Wagon 5dr Auto 1sp AWD 390kW [MY25]",
    "variant_match": false,
    "year": 2025
@@ -4053,7 +4067,7 @@
    "year": 2026
   },
   "drive:970492719": {
-   "active": true,
+   "active": false,
    "condition": "used",
    "distance_km": null,
    "extra": {
@@ -4081,6 +4095,7 @@
    "state": "QLD",
    "title": "2025 BYD SEALION 7",
    "url": "https://www.drive.com.au/cars-for-sale/car/970492719/",
+   "vanished_on": "2026-12-29",
    "variant": "Premium Wagon 5dr Auto 1sp AC230kW [MY25]",
    "variant_match": true,
    "year": 2025
@@ -4116,7 +4131,7 @@
    "year": 2025
   },
   "drive:970531636": {
-   "active": true,
+   "active": false,
    "condition": "used",
    "distance_km": null,
    "extra": {
@@ -4140,6 +4155,7 @@
    "state": "QLD",
    "title": "2025 BYD SEALION 7",
    "url": "https://www.drive.com.au/cars-for-sale/car/970531636/",
+   "vanished_on": "2026-12-29",
    "variant": "Performance Wagon 5dr Auto 1sp AWD 390kW [MY25]",
    "variant_match": false,
    "year": 2025
@@ -4175,7 +4191,7 @@
    "year": 2026
   },
   "drive:970541248": {
-   "active": true,
+   "active": false,
    "condition": "used",
    "distance_km": null,
    "extra": {
@@ -4199,18 +4215,13 @@
    "state": "QLD",
    "title": "2026 BYD SEALION 7",
    "url": "https://www.drive.com.au/cars-for-sale/car/970541248/",
+   "vanished_on": "2026-12-29",
    "variant": "Performance Wagon 5dr Auto 1sp AWD 390kW [MY25]",
    "variant_match": false,
    "year": 2026
   }
  },
  "runs": [
-  {
-   "date": "2026-11-28",
-   "new": 0,
-   "sources_ok": [],
-   "total_active": 74
-  },
   {
    "date": "2026-11-29",
    "new": 0,
@@ -4461,6 +4472,15 @@
     "drive"
    ],
    "total_active": 69
+  },
+  {
+   "date": "2026-12-29",
+   "new": 0,
+   "sources_ok": [
+    "carsguide",
+    "drive"
+   ],
+   "total_active": 64
   }
  ],
  "version": 1
